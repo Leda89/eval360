@@ -42,4 +42,4 @@ printAge(5)
 
 // //import everything
 import * as helper from './helpers/printHelper.js'
-helper.printAge(15)
+helper.printAge(20)
