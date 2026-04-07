@@ -7,5 +7,5 @@
 import { happyBD } from "./helpers/printHelper.js";
 happyBD ("Alisa", 18);
     
-import { happyBD } from "./helpers/printHelper.js";
-happyBD ("Leda", 10);
+// import { happyBD } from "./helpers/printHelper.js";
+// happyBD ("Leda", 10);
